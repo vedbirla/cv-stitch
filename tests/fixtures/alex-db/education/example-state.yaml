@@ -1,0 +1,15 @@
+# education/example-state.yaml - Example State University
+id: example-state
+title: Example State University
+role: B.S. Physics
+location: Exampleville, ST
+start: '2023-09'
+end: '2027-05'
+dates_display: Expected May 2027
+tags: [research]
+source: alex-resume.tex:L15
+bullets:
+- id: example-state.coursework
+  label: Relevant Coursework
+  text: Optics, Statistical Mechanics, Numerical Methods
+  source: alex-resume.tex:L16

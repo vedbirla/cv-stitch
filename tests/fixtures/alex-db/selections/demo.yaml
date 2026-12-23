@@ -1,0 +1,19 @@
+# selections/demo.yaml - fixture preset
+name: demo
+description: Everything, short wording
+contact:
+  phone: true
+sections:
+  education:
+  - id: example-state
+  skills:
+  - id: sk-programming
+    bullets:
+    - sk-programming.line~short
+  research:
+  - id: example-lab
+    bullets:
+    - example-lab.align
+    - example-lab.code~long
+  projects:
+  - id: widget-tester

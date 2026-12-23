@@ -1,0 +1,36 @@
+# research/example-lab.yaml - Example Optics Lab (fictional)
+# A hand-written comment that must survive edits.
+id: example-lab
+title: Example Optics Lab
+role: Undergraduate Researcher
+location: Exampleville, ST
+start: '2025-06'
+end:
+  conflict: cf-lab-end
+  status: open
+  default: 1
+  chosen: null
+  resolved_by: null
+  resolved_at: null
+  note: The two sources disagree on the end month.
+  candidates:
+  - value: '2025-08'
+    source: alex-resume.tex:L23
+  - value: '2025-09'
+    source: alex-notes.md:L3
+dates_display: Jun 2025 -- Aug 2025
+tags: [research, hardware, optics, lab]
+source: alex-resume.tex:L23
+bullets:
+- id: example-lab.align
+  text: Aligned a laser interferometer and measured mirror flatness to within 5% of the specification.
+  source: alex-resume.tex:L24
+  # comment inside a bullet
+  tags: [optics]
+- id: example-lab.code
+  text: Wrote Python scripts to automate data capture from a photodiode.
+  source: alex-resume.tex:L25
+  variants:
+  - id: example-lab.code~long
+    text: Wrote Python scripts to automate data capture from a photodiode and plot the fringes.
+    source: alex-notes.md:L5

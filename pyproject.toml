@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cv-stitch"
+version = "0.1.0"
+description = "Deterministically tailor a LaTeX resume from a YAML database to a job posting; rdb manages the database."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = [
+  "pydantic>=2.5",
+  "PyYAML>=6.0",
+  "Jinja2>=3.1",
+  "pypdf>=4.0",
+]
+
+[project.optional-dependencies]
+ai = ["anthropic>=0.40"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+cv-stitch = "cv_stitch.cli:main"
+resume-adjust = "cv_stitch.cli:main"  # deprecated alias, removed after one release
+rdb = "cv_stitch.db.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cv_stitch = ["taxonomy.yaml", "templates/*.j2", "db/static/*", "db/migrations/*", "db/templates/*.tex"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

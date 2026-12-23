@@ -1,0 +1,24 @@
+# Selection rules for the fictional example.  Every key is optional (defaults in models.py).
+page_limit: 1
+sections_order: [education, skills, experience, research, projects, leadership, awards]
+section_titles:
+  education: Education
+  skills: Technical Skills
+  experience: Experience
+  research: Research
+  projects: Projects
+  leadership: Leadership
+  awards: Awards
+max_bullets_per_entry: 3
+min_bullets_per_entry: 1
+max_entries_per_section: {projects: 2}
+must_include: [bw-automation]        # entry or bullet ids that always appear
+never_include: [bw-fixture]          # ids that never appear
+section_weights: {experience: 1.1, research: 1.1, projects: 0.9, leadership: 0.7}
+entry_order: date                    # date | score | db
+bullet_order: db                     # db | score
+reorder_skills: true
+max_coursework: 8
+layout:
+  lines_per_page: 60
+  chars_per_line: 118

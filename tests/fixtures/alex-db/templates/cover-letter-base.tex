@@ -1,0 +1,26 @@
+% cover-letter-base.tex - generic letter template for the test fixture.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+  {\Large\scshape <<NAME>>}\\[2pt]
+  <<PHONE>> \quad
+  \href{mailto:<<EMAIL>>}{<<EMAIL>>} \quad
+  \href{<<LINKEDIN_URL>>}{<<LINKEDIN_LABEL>>} \quad
+  \href{<<WEBSITE_URL>>}{<<WEBSITE_LABEL>>}
+\end{center}
+
+<<DATE_LINE>>Dear Hiring Manager,
+
+<<BODY>>
+
+Sincerely,\\[4pt]
+<<NAME>>
+
+\end{document}

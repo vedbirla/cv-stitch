@@ -1,0 +1,83 @@
+% cv-stitch default template: single column, standard packages only.
+% Jinja delimiters (see render.py): blocks use double-paren-star, variables triple parens.
+% Every variable is LaTeX-escaped automatically unless it is marked Raw in Python.
+\documentclass[letterpaper,((( font_size )))]{((( doc_class )))}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}   % XeTeX/LuaTeX (e.g. tectonic): Latin Modern via fontspec
+\fi
+\usepackage[margin=((( margin )))in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{amsmath,amssymb}
+\usepackage{textcomp}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\raggedbottom
+\raggedright
+\titleformat{\section}{\large\bfseries\scshape}{}{0em}{}[\vspace{-6pt}\rule{\textwidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\setlist[itemize]{leftmargin=1.4em,topsep=1pt,itemsep=0pt,parsep=0pt,partopsep=0pt,label=((( bullet_symbol )))}
+
+\newcommand{\entryhead}[4]{%
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-2pt}}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries ((( contact.name )))}\\[3pt]
+  \small ((( contact_line )))
+\end{center}
+\vspace{-6pt}
+((* for sec in sections *))
+((* if sec.kind == "education" *))
+\section{((( sec.title )))}
+((* for ed in sec.rows *))
+\entryhead{((( ed.institution )))}{((( ed.dates )))}{((( ed.degree )))}{((( ed.location )))}
+((* if ed.details or ed.coursework *))
+\begin{itemize}
+((* for d in ed.details *))  \item ((( d )))
+((* endfor *))((* if ed.coursework *))  \item \textbf{Relevant Coursework:} ((( ed.coursework|join(", ") )))
+((* endif *))\end{itemize}
+((* endif *))
+((* endfor *))
+((* elif sec.kind == "skills" *))
+\section{((( sec.title )))}
+\begin{itemize}
+((* for g in sec.rows *))  \item \textbf{((( g.group ))):} ((( g.names|join(", ") )))
+((* endfor *))\end{itemize}
+((* elif sec.kind == "coursework" *))
+\section{((( sec.title )))}
+((( sec.rows|join(", ") )))
+((* elif sec.kind == "awards" *))
+\section{((( sec.title )))}
+\begin{itemize}
+((* for a in sec.rows *))  \item \textbf{((( a.title )))}((* if a.org *)), ((( a.org )))((* endif *))((* if a.description *)) --- ((( a.description )))((* endif *))((* if a.dates *))\hfill ((( a.dates )))((* endif *))
+((* endfor *))\end{itemize}
+((* else *))
+\section{((( sec.title )))}
+((* for e in sec.rows *))
+\entryhead{((( e.org )))}{((( e.dates )))}{((( e.role )))}{((( e.location )))}
+((* if e.bullets *))
+\begin{itemize}
+((* for b in e.bullets *))  \item ((( b )))
+((* endfor *))\end{itemize}
+((* endif *))
+\vspace{2pt}
+((* endfor *))
+((* endif *))
+((* endfor *))
+
+% measured by render.py to decide whether more content fits (keep this line short: TeX wraps logs at 79 chars)
+\typeout{RAFILL \the\pagetotal/\the\pagegoal/\the\baselineskip/\thepage}
+\end{document}

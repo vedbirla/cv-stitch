@@ -1,0 +1,20 @@
+"""NNNN_example: rename the entry field `org` to `organization` (EXAMPLE ONLY - not a real migration).
+
+Copy to 0002_<name>.py (here or in <db>/migrations/) to use. `rdb migrate` calls migrate(root) once, then sets
+meta.yaml schema_version to 2.
+"""
+import re
+from pathlib import Path
+
+SKIP = {"tools", "templates", "selections", "tests", "build", "sources", "migrations"}
+
+
+def migrate(root: Path) -> None:
+    for f in sorted(root.glob("*/*.yaml")):
+        if f.parent.name in SKIP:
+            continue
+        text = f.read_text(encoding="utf-8")
+        new = re.sub(r"(?m)^org:", "organization:", text)   # top-level key only; comments are untouched
+        if new != text:
+            f.write_text(new, encoding="utf-8")
+            print("migrated", f.relative_to(root))

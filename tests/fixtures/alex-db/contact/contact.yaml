@@ -1,0 +1,23 @@
+# contact/contact.yaml - Alex Example (fictional)
+id: contact
+title: Alex Example
+tags: []
+source: alex-resume.tex:L10
+bullets: []
+facts:
+- key: name
+  value: Alex Example
+  source: alex-resume.tex:L10
+- key: email
+  value: alex@example.com
+  source: alex-resume.tex:L11
+- key: phone
+  value: +1 (555) 010-0100
+  source: alex-resume.tex:L11
+links:
+- label: linkedin.com/in/alex-example
+  url: https://linkedin.com/in/alex-example/
+  source: alex-resume.tex:L12
+- label: alex.example.org
+  url: https://alex.example.org
+  source: alex-resume.tex:L12

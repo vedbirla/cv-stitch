@@ -1,0 +1,124 @@
+# Skills / keyword taxonomy.
+#   canonical key:
+#     label: printed name (defaults to the key)
+#     category: free-form grouping used in reports
+#     synonyms: phrases matched case-insensitively on token boundaries
+#     abbrevs: short forms matched CASE-SENSITIVELY (avoids "go"/"ml"/"r" false positives)
+# Extend or override with `--taxonomy my-taxonomy.yaml` (keys there replace keys here).
+
+# ---- programming languages
+python: {label: Python, category: language, synonyms: [python3, python 3, python2, cpython]}
+c++: {label: C++, category: language, synonyms: [cpp, cplusplus, c plus plus, modern c++, c++17, c++20]}
+c: {label: C, category: language, abbrevs: [C]}
+c#: {label: "C#", category: language, synonyms: [csharp, c sharp]}
+java: {label: Java, category: language}
+javascript: {label: JavaScript, category: language, synonyms: [js, ecmascript, es6]}
+typescript: {label: TypeScript, category: language}
+go: {label: Go, category: language, synonyms: [golang], abbrevs: [Go]}
+rust: {label: Rust, category: language}
+julia: {label: Julia, category: language}
+r: {label: R, category: language, synonyms: [rstats, r language], abbrevs: [R]}
+matlab: {label: MATLAB, category: language, synonyms: [simulink]}
+mathematica: {label: Mathematica, category: language, synonyms: [wolfram language, wolfram mathematica]}
+fortran: {label: Fortran, category: language}
+sql: {label: SQL, category: language, synonyms: [structured query language, t-sql, pl/sql]}
+bash: {label: Bash, category: language, synonyms: [shell scripting, shell script, bash script, bash scripting, zsh, shell]}
+verilog: {label: Verilog, category: language, synonyms: [systemverilog, vhdl, hdl]}
+labview: {label: LabVIEW, category: language}
+html/css: {label: HTML/CSS, category: language, synonyms: [html, css, html5]}
+latex: {label: LaTeX, category: tool, synonyms: [tex]}
+
+# ---- scientific python / data
+numpy: {label: NumPy, category: library}
+scipy: {label: SciPy, category: library}
+pandas: {label: pandas, category: library}
+matplotlib: {label: Matplotlib, category: library, synonyms: [seaborn, plotly]}
+pytorch: {label: PyTorch, category: library, synonyms: [torch]}
+tensorflow: {label: TensorFlow, category: library, synonyms: [keras, tf2]}
+jax: {label: JAX, category: library}
+scikit-learn: {label: scikit-learn, category: library, synonyms: [sklearn, scikit learn]}
+spark: {label: Spark, category: data, synonyms: [apache spark, pyspark]}
+postgresql: {label: PostgreSQL, category: data, synonyms: [postgres, psql]}
+mysql: {label: MySQL, category: data}
+mongodb: {label: MongoDB, category: data, synonyms: [mongo]}
+data analysis: {label: Data analysis, category: method, synonyms: [data analytics, analyze data, analyzing data, analysing data, statistical analysis, data analyses]}
+data visualization: {label: Data visualization, category: method, synonyms: [visualization, visualisation, dashboards, dashboarding]}
+data pipelines: {label: Data pipelines, category: method, synonyms: [data pipeline, etl, elt, data engineering]}
+statistics: {label: Statistics, category: math, synonyms: [statistical, statistical methods, statistical modeling, hypothesis testing, bayesian statistics]}
+
+# ---- ML / AI
+machine learning: {label: Machine learning, category: ml, synonyms: [machine-learning, statistical learning], abbrevs: [ML]}
+deep learning: {label: Deep learning, category: ml, synonyms: [neural networks, neural network]}
+artificial intelligence: {label: AI, category: ml, abbrevs: [AI]}
+computer vision: {label: Computer vision, category: ml, abbrevs: [CV]}
+natural language processing: {label: NLP, category: ml, synonyms: [nlp, language models, llm, llms, large language models]}
+reinforcement learning: {label: Reinforcement learning, category: ml, abbrevs: [RL]}
+optimization: {label: Optimization, category: math, synonyms: [optimisation, convex optimization, numerical optimization, gradient descent]}
+
+# ---- software engineering
+git: {label: Git, category: tool, synonyms: [github, gitlab, version control]}
+linux: {label: Linux, category: tool, synonyms: [unix, ubuntu, debian, red hat, rhel]}
+docker: {label: Docker, category: tool, synonyms: [containers, containerization, podman]}
+kubernetes: {label: Kubernetes, category: tool, synonyms: [k8s]}
+ansible: {label: Ansible, category: tool, synonyms: [terraform, infrastructure as code, iac]}
+ci/cd: {label: CI/CD, category: practice, synonyms: [continuous integration, continuous deployment, continuous delivery, github actions, jenkins]}
+cloud: {label: Cloud, category: tool, synonyms: [aws, gcp, azure, amazon web services, google cloud, ec2, s3]}
+rest api: {label: REST APIs, category: practice, synonyms: [rest api, restful, apis, api, web services, graphql]}
+backend: {label: Backend development, category: practice, synonyms: [back-end, server-side, server side, backend development]}
+frontend: {label: Frontend development, category: practice, synonyms: [front-end, react, vue, angular, ui development]}
+databases: {label: Databases, category: data, synonyms: [database, database management, data modeling, schema design]}
+testing: {label: Testing, category: practice, synonyms: [unit testing, unit tests, test automation, pytest, integration testing, test driven development, tdd]}
+software engineering: {label: Software engineering, category: practice, synonyms: [software development, software engineer, coding, programming]}
+distributed systems: {label: Distributed systems, category: practice, synonyms: [distributed computing, microservices]}
+high performance computing: {label: HPC, category: computing, synonyms: [hpc, supercomputer, supercomputing, supercomputers, cluster computing, slurm, parallel computing, mpi, openmp]}
+gpu: {label: GPU computing, category: computing, synonyms: [cuda, gpus, gpu programming, opencl]}
+embedded systems: {label: Embedded systems, category: hardware, synonyms: [embedded, firmware, microcontroller, microcontrollers, rtos]}
+scientific computing: {label: Scientific computing, category: computing, synonyms: [numerical methods, numerical simulation, numerical analysis, computational physics, computational science]}
+simulation: {label: Simulation, category: computing, synonyms: [simulations, simulate, simulated, modeling and simulation, monte carlo, finite element, fea, fem, comsol]}
+
+# ---- hardware / lab
+debugging: {label: Debugging / troubleshooting, category: practice, synonyms: [debug, troubleshooting, troubleshoot, root cause, root-cause, failure analysis]}
+automation: {label: Automation, category: practice, synonyms: [automate, automated, automating, test automation, scripting]}
+arduino: {label: Arduino, category: hardware}
+raspberry pi: {label: Raspberry Pi, category: hardware}
+oscilloscope: {label: Oscilloscopes, category: lab, synonyms: [oscilloscopes, multimeter, multimeters, spectrum analyzer, function generator, lab equipment, test equipment]}
+soldering: {label: Soldering, category: lab, synonyms: [solder, pcb assembly, rework]}
+machining: {label: Machining, category: lab, synonyms: [machine shop, lathe, mill, cnc]}
+cad: {label: CAD, category: lab, synonyms: [solidworks, fusion 360, autodesk fusion 360, autocad, onshape, inventor, computer-aided design, computer aided design]}
+pcb design: {label: PCB design, category: hardware, synonyms: [pcb, altium, kicad, eagle, circuit design, schematic capture]}
+electronics: {label: Electronics, category: hardware, synonyms: [analog electronics, digital electronics, circuits, circuit, electrical engineering]}
+rf: {label: RF / microwave, category: hardware, synonyms: [microwave, radio frequency, rf engineering], abbrevs: [RF]}
+optics: {label: Optics, category: lab, synonyms: [photonics, lasers, laser, optical, optics alignment, optical alignment, optical systems, spectroscopy, interferometry]}
+cryogenics: {label: Cryogenics, category: lab, synonyms: [cryogenic, low temperature, low-temperature, dilution refrigerator, cryostat]}
+vacuum: {label: Vacuum systems, category: lab, synonyms: [vacuum systems, ultra-high vacuum, uhv]}
+experimental physics: {label: Experimental physics, category: lab, synonyms: [experimental, experiments, lab, lab work, laboratory, hands-on, benchtop, bench top, prototyping, prototype]}
+data acquisition: {label: Data acquisition, category: lab, synonyms: [daq, instrumentation, measurement, measurements, sensors, characterization]}
+test engineering: {label: Test engineering, category: hardware, synonyms: [qualification testing, environmental testing, test station, test fixture, fixture, validation, verification, hardware testing, test plans]}
+spacecraft: {label: Spacecraft / aerospace, category: domain, synonyms: [satellite, satellites, cubesat, smallsat, aerospace, spaceflight, payload, payloads]}
+
+# ---- physics / math domains
+physics: {label: Physics, category: domain, synonyms: [physicist]}
+quantum mechanics: {label: Quantum mechanics, category: domain, synonyms: [quantum physics, quantum theory]}
+quantum computing: {label: Quantum computing, category: domain, synonyms: [quantum information, quantum information science, qis, qubits, qubit, quantum circuits, quantum algorithms, quantum simulation]}
+quantum sensing: {label: Quantum sensing, category: domain, synonyms: [quantum sensors, nv centers, nitrogen-vacancy, magnetometry]}
+condensed matter: {label: Condensed matter, category: domain, synonyms: [solid state physics, solid-state physics, materials science, superconductivity, superconducting]}
+tensor networks: {label: Tensor networks, category: method, synonyms: [tensor network, dmrg, tebd, tdvp, matrix product states, mps]}
+lattice field theory: {label: Lattice field theory, category: domain, synonyms: [lattice qcd, lattice gauge theory, qcd]}
+particle physics: {label: Particle / nuclear physics, category: domain, synonyms: [high energy physics, nuclear physics, hep, nuclear theory]}
+electromagnetism: {label: Electromagnetism, category: domain, synonyms: [electrodynamics, electromagnetics, maxwell]}
+statistical mechanics: {label: Statistical mechanics, category: domain, synonyms: [thermodynamics, statistical physics]}
+linear algebra: {label: Linear algebra, category: math, synonyms: [abstract linear algebra, matrix algebra]}
+probability: {label: Probability, category: math, synonyms: [probability theory, stochastic processes, stochastic]}
+differential equations: {label: Differential equations, category: math, synonyms: [ode, odes, pde, pdes, partial differential equations]}
+signal processing: {label: Signal processing, category: math, synonyms: [dsp, fourier analysis, filtering, fft]}
+control systems: {label: Control systems, category: hardware, synonyms: [controls, control theory, pid, feedback control]}
+group theory: {label: Group theory, category: math, synonyms: [abstract algebra, representation theory]}
+algorithms: {label: Algorithms & data structures, category: cs, synonyms: [data structures, algorithm, algorithm design]}
+mathematical modeling: {label: Mathematical modeling, category: math, synonyms: [mathematical modelling, modeling, modelling, applied mathematics, applied math]}
+research: {label: Research, category: practice, synonyms: [researcher, research and development, r&d, publication, publications, peer-reviewed]}
+
+# ---- soft skills (reported, lower weight is fine)
+communication: {label: Communication, category: soft, synonyms: [presentation, presentations, presented, technical writing, written communication, verbal communication, talk, poster]}
+leadership: {label: Leadership, category: soft, synonyms: [led, lead, leading, mentoring, mentored, managed, management]}
+collaboration: {label: Collaboration, category: soft, synonyms: [collaborated, collaborating, collaborative, cross-functional, teamwork, coordinating, coordinated]}
+project management: {label: Project management, category: soft, synonyms: [roadmap, timeline, planning, stakeholder]}

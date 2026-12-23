@@ -1,0 +1,26 @@
+R&D Test Engineer I -- Precision Sensors
+Imaginary Optics Ltd. | Boulder, CO | Full-time, on-site
+
+Our lab builds laser-based sensors for industrial measurement. We're looking for an early career
+engineer or physicist to design and run experiments on our next-generation prototypes.
+
+IN THIS ROLE YOU WILL
+* Plan and execute characterization and environmental testing of optical sensor prototypes
+* Automate test stations and data acquisition with Python and LabVIEW
+* Debug analog electronics with oscilloscopes and spectrum analyzers
+* Analyze measurement data and write clear test reports
+* Work hands-on with optics alignment, soldering and fixture assembly
+
+YOU MIGHT BE A FIT IF YOU HAVE
+* A BS or MS in physics, engineering physics, electrical engineering or similar
+* 0-2 years of lab experience (research or internships count)
+* Programming experience in Python or MATLAB
+* Comfort with electronics and lab test equipment
+
+BONUS POINTS
+* Experience with lasers / optics or vacuum systems
+* PCB design (KiCad or Altium) and embedded C/C++
+* Simulation experience (COMSOL, finite element, or your own numerical code)
+* Linux and Git
+
+Pay range $85,000 - $105,000. Equal opportunity employer.

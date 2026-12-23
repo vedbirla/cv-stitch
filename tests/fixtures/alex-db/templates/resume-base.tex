@@ -1,0 +1,27 @@
+% resume-base.tex - minimal template for the test fixture (generic; not anyone's real resume look).
+% Markers filled by `rdb build-tex`: NAME, PHONE_LINE, EMAIL, LINKEDIN_URL/LABEL, WEBSITE_URL/LABEL, BODY (in << >>).
+\documentclass[letterpaper,10pt]{article}
+\usepackage[margin=0.6in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}
+\pagestyle{empty}
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{\scshape\raggedright\large\bfseries}{}{0em}{}[\titlerule]
+\newcommand{\resumeItem}[2]{\item\small{\textbf{#1}{: #2}}}
+\newcommand{\resumeItemPlain}[1]{\item\small{#1}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=*, noitemsep, topsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+\newcommand{\resumeSubheading}[4]{\item[]
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}\textbf{#1} & #4 \\ \textit{\small#3} & \textit{\small#2} \\ \end{tabular*}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*, noitemsep, topsep=0pt]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\begin{document}
+\begin{center}
+  {\Huge <<NAME>>} \\
+  <<PHONE_LINE>> \href{mailto:<<EMAIL>>}{<<EMAIL>>} ~ \href{<<LINKEDIN_URL>>}{<<LINKEDIN_LABEL>>} ~ \href{<<WEBSITE_URL>>}{<<WEBSITE_LABEL>>}
+\end{center}
+<<BODY>>
+\end{document}

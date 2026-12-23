@@ -1,0 +1,28 @@
+Data Scientist, New Grad (2027)
+Fictional Freight Co. - San Francisco, CA (Hybrid)
+
+About the role
+We are hiring recent graduates to join our forecasting team. You will build machine learning
+models that predict shipment demand and help operations make better decisions.
+
+What you'll do
+- Build, validate and deploy forecasting models in Python
+- Write SQL to pull and clean data from our PostgreSQL warehouse
+- Build ETL / data pipelines and dashboards for stakeholders
+- Present results to cross-functional partners
+
+Minimum qualifications:
+- Bachelor's degree (or graduating by June 2027) in a quantitative field: CS, statistics, physics, engineering or math
+- Proficiency in Python3 (pandas, NumPy) and SQL
+- Coursework or experience in statistics and machine learning (e.g. scikit-learn)
+- Experience with Git
+
+Preferred qualifications:
+- Internship experience in data science or ML
+- Familiarity with PyTorch or other deep learning frameworks
+- Experience with cloud platforms (AWS or GCP) and Docker
+- Strong written and verbal communication
+
+Benefits
+- Competitive salary, 401(k), health insurance, commuter benefits
+Fictional Freight Co. is an equal opportunity employer.

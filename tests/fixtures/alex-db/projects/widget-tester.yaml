@@ -1,0 +1,17 @@
+# projects/widget-tester.yaml - Widget Tester (fictional)
+id: widget-tester
+title: Widget Tester
+role: Personal Project
+start: '2026-01'
+end: '2026-03'
+dates_display: Jan 2026 -- Mar 2026
+tags: [software, hardware, testing, python]
+source: alex-resume.tex:L28
+bullets:
+- id: widget-tester.build
+  text: Built a small test rig for widgets with an Arduino and a Python dashboard.
+  source: alex-resume.tex:L29
+- id: widget-tester.secret
+  text: An old line the owner commented out.
+  source: alex-resume.tex:L30
+  tags: [hidden]

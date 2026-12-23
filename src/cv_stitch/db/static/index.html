@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rdb ui</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <strong>resume-db</strong>
+  <nav id="tabs">
+    <button data-tab="resume" class="active">Resume</button>
+    <button data-tab="edit">Edit</button>
+    <button data-tab="conflicts">Conflicts <span id="conflict-count" class="badge"></span></button>
+    <button data-tab="template">Template</button>
+    <button data-tab="letters">Cover letters</button>
+  </nav>
+  <span id="status" class="muted"></span>
+</header>
+
+<main>
+  <!-- ======================= RESUME ======================= -->
+  <section id="tab-resume" class="tab three">
+    <div class="pane" id="left">
+      <input id="search" type="search" placeholder="Search entries and bullets…">
+      <div id="tagfilter" class="chips"></div>
+      <div id="tree"></div>
+    </div>
+    <div class="pane" id="middle">
+      <div class="toolbar">
+        <label>Preset <select id="preset"></select></label>
+        <button id="save-sel">Save selection as…</button>
+        <label title="print the phone number in the header"><input type="checkbox" id="phone" checked> phone</label>
+      </div>
+      <div id="selection"></div>
+    </div>
+    <div class="pane" id="right">
+      <div class="preview" id="resume-preview"></div>
+    </div>
+  </section>
+
+  <!-- ======================= EDIT ======================= -->
+  <section id="tab-edit" class="tab hidden">
+    <div class="pane wide">
+      <div class="toolbar">
+        <label>Entry <select id="edit-entry"></select></label>
+        <button id="edit-reload">Reload</button>
+        <span class="sep"></span>
+        <button id="show-new-entry">Add entry…</button>
+        <button id="show-new-section">Add section…</button>
+      </div>
+      <form id="new-entry" class="box hidden">
+        <h3>New entry</h3>
+        <label>Section <select name="section"></select></label>
+        <label>id (= file name) <input name="id" placeholder="my-new-project" required pattern="[a-z0-9][a-z0-9-]*"></label>
+        <label>Title <input name="title" required></label>
+        <label>Source <input name="source" placeholder="owner (YYYY-MM-DD) or file.tex:L12"></label>
+        <label>Tags <input name="tags" placeholder="hardware, research"></label>
+        <button type="submit">Create</button>
+      </form>
+      <form id="new-section" class="box hidden">
+        <h3>New section (a new folder)</h3>
+        <label>Folder name <input name="name" placeholder="certifications" required pattern="[a-z0-9][a-z0-9-]*"></label>
+        <label>Printed title <input name="title" placeholder="Certifications"></label>
+        <label>Style <select name="style"><option>entries</option><option>lines</option><option>letter</option></select></label>
+        <button type="submit">Create</button>
+      </form>
+      <form id="edit-form"></form>
+      <div id="edit-result"></div>
+      <details><summary>YAML file (read-only)</summary><pre id="edit-yaml"></pre></details>
+    </div>
+  </section>
+
+  <!-- ======================= CONFLICTS ======================= -->
+  <section id="tab-conflicts" class="tab hidden">
+    <div class="pane wide">
+      <div class="toolbar"><label><input type="checkbox" id="conf-all"> show resolved too</label></div>
+      <div id="conflicts"></div>
+    </div>
+  </section>
+
+  <!-- ======================= TEMPLATE ======================= -->
+  <section id="tab-template" class="tab hidden">
+    <div class="pane wide">
+      <div class="toolbar">
+        <label>Template <select id="tpl-name"></select></label>
+        <button id="tpl-save">Save</button>
+        <button id="tpl-reload">Revert</button>
+        <span id="tpl-msg" class="muted"></span>
+      </div>
+      <p class="muted">The look of every resume (preamble, macros, header). Keep the &lt;&lt;MARKERS&gt;&gt;: the tools fill them in.
+        Saving re-runs the preview of the current selection.</p>
+      <textarea id="tpl-text" spellcheck="false"></textarea>
+    </div>
+  </section>
+
+  <!-- ======================= COVER LETTERS ======================= -->
+  <section id="tab-letters" class="tab two hidden">
+    <div class="pane" id="cl-left">
+      <div class="toolbar">
+        <label>Start from <select id="cl-letter"></select></label>
+        <label>Tag <select id="cl-tag"><option value="">all</option></select></label>
+      </div>
+      <div class="fields">
+        <label>Company <input id="cl-company"></label>
+        <label>Role <input id="cl-role"></label>
+        <label>Date (optional) <input id="cl-date" placeholder="e.g. January 5, 2027"></label>
+      </div>
+      <h3>Letter (in order)</h3>
+      <ol id="cl-chosen"></ol>
+      <h3>Blocks</h3>
+      <div id="cl-blocks"></div>
+      <details id="cl-facts-box"><summary>Preferences for this job</summary><div id="cl-facts"></div></details>
+      <details><summary>Letter rules (RULES.md)</summary><pre id="cl-rules"></pre></details>
+    </div>
+    <div class="pane" id="cl-right">
+      <div class="preview" id="letter-preview"></div>
+    </div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

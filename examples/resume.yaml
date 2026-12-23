@@ -1,0 +1,186 @@
+# Fictional example database. Every person, school, company and number here is made up.
+# Bullet `text` is the primary phrasing; `variants` are alternative phrasings of the SAME true fact.
+# Inline math may be written as \( ... \) (passed to LaTeX as-is); everything else is escaped.
+contact:
+  name: Jordan Q. Example
+  email: jordan.example@example.com
+  phone: "+1 (555) 010-0199"
+  location: Exampleville, ST
+  links:
+    - {label: github.com/jqexample, url: "https://github.com/jqexample"}
+    - {label: jqexample.dev, url: "https://jqexample.dev"}
+
+education:
+  - id: edu-esu
+    institution: Example State University
+    degree: B.S. Engineering Physics, Minor in Computer Science
+    location: Exampleville, ST
+    start: "2023-09"
+    end: "2027-05"
+    dates_display: Expected May 2027
+    gpa: "3.7/4.0"
+    honors: ["Dean's List (6 semesters)"]
+    coursework: [Classical Mechanics, Electromagnetism, Quantum Mechanics, Signals and Systems,
+                 Probability and Statistics, Data Structures, Numerical Methods, Circuits Lab,
+                 Machine Learning, Linear Algebra]
+
+experience:
+  - id: exp-brightwater
+    org: Example Instruments
+    role: Hardware Test Engineering Intern
+    location: Sampletown, ST
+    start: "2026-06"
+    end: "2026-08"
+    skills: [Python, LabVIEW, oscilloscopes, test engineering, data acquisition]
+    tags: [hardware, test]
+    bullets:
+      - id: bw-automation
+        text: Automated a thermal-cycling test station in Python, cutting manual operator time per unit from 40 to 12 minutes.
+        variants:
+          - Wrote Python test automation for a thermal-cycling station, reducing hands-on time per unit from 40 to 12 minutes.
+        keywords: [test automation, data acquisition]
+        priority: 5
+      - id: bw-daq
+        text: Built a data acquisition pipeline that logged sensor readings from 16 channels to PostgreSQL and flagged out-of-spec units.
+        variants:
+          - Logged 16 channels of sensor measurements to PostgreSQL and added automatic out-of-spec flagging.
+        keywords: [sensors, measurement, database]
+      - id: bw-failure
+        text: Investigated three field failures with oscilloscopes and multimeters and wrote root-cause reports adopted by the design team.
+        keywords: [failure analysis, root cause]
+      - id: bw-fixture
+        text: Designed a test fixture in SolidWorks and assembled it with the machine shop.
+        priority: 2
+
+  - id: exp-parcel
+    org: Sample Analytics
+    role: Data Science Intern
+    location: Remote
+    start: "2025-06"
+    end: "2025-08"
+    skills: [Python, pandas, scikit-learn, SQL]
+    tags: [data, ml]
+    bullets:
+      - id: pa-forecast
+        text: Built a gradient-boosted demand forecasting model in scikit-learn that reduced weekly forecast error by 9% on held-out data.
+        variants:
+          - Trained a machine learning model (gradient boosting, scikit-learn) for demand forecasting; 9% lower weekly error on held-out data.
+        keywords: [machine learning, forecasting, statistics]
+        priority: 5
+      - id: pa-sql
+        text: Wrote SQL and pandas ETL jobs consolidating four data sources into one analytics table used by two product teams.
+        keywords: [data pipelines, etl]
+      - id: pa-dashboard
+        text: Created a dashboard of delivery-time metrics and presented findings to the operations lead.
+        keywords: [data visualization, communication]
+        priority: 2
+
+research:
+  - id: res-fluids
+    org: Example State University, Fluid Dynamics Lab
+    role: Undergraduate Researcher
+    location: Exampleville, ST
+    start: "2025-09"
+    end: present
+    skills: [Python, NumPy, SciPy, simulation, experimental physics]
+    tags: [research, physics]
+    bullets:
+      - id: fl-sim
+        text: Implemented a finite-difference simulation of 2D channel flow in Python and NumPy, validated against analytic Poiseuille profiles to within 2%.
+        variants:
+          - Wrote a NumPy finite-difference solver for 2D channel flow; agreed with the analytic profile to within 2%.
+        keywords: [numerical methods, scientific computing, simulation]
+        priority: 4
+      - id: fl-piv
+        text: Ran particle image velocimetry experiments, calibrating the laser sheet and cameras and analysing 200 GB of image data.
+        variants:
+          - Performed laser-based flow measurements (particle image velocimetry), including optics alignment and analysis of 200 GB of images.
+        keywords: [optics, experimental physics, data analysis, measurement]
+        priority: 4
+      - id: fl-cluster
+        text: Moved the lab's parameter sweeps to the university HPC cluster with Slurm job arrays, running 500 cases overnight.
+        keywords: [hpc, slurm, linux]
+      - id: fl-poster
+        text: Presented a poster on the solver at the regional undergraduate research symposium.
+        keywords: [communication]
+        priority: 2
+
+projects:
+  - id: prj-weather
+    org: Solar-Powered Weather Station
+    role: Personal project
+    start: "2024-03"
+    end: "2024-06"
+    skills: [Arduino, C++, PCB design, soldering]
+    bullets:
+      - id: ws-build
+        text: Designed and soldered a custom PCB around an Arduino with temperature, pressure and humidity sensors, powered by a 5 W solar panel.
+        keywords: [embedded systems, electronics, pcb design]
+        priority: 4
+      - id: ws-firmware
+        text: Wrote low-power C++ firmware that uploads readings every 10 minutes and runs for weeks on one charge.
+        keywords: [embedded systems, firmware]
+  - id: prj-plotlib
+    org: Open-source contributions to a plotting library
+    role: Contributor
+    start: "2025-01"
+    end: present
+    skills: [Python, Git, testing, CI/CD]
+    bullets:
+      - id: pl-feature
+        text: Added a colour-blind-safe palette option and 30 unit tests to an open-source Python plotting library; merged upstream.
+        keywords: [testing, git, data visualization]
+      - id: pl-ci
+        text: Set up GitHub Actions to run the test suite on Linux and macOS for every pull request.
+        keywords: [ci/cd, git, linux]
+        priority: 2
+  - id: prj-pendulum
+    org: Chaotic Double Pendulum
+    role: Course project
+    start: "2024-10"
+    end: "2024-12"
+    skills: [Python, SciPy, differential equations]
+    bullets:
+      - id: dp-ode
+        text: Integrated the double-pendulum equations of motion with SciPy and measured the Lyapunov exponent \(\lambda \approx 7.5\,\mathrm{s}^{-1}\).
+        keywords: [differential equations, simulation, scientific computing]
+      - id: dp-video
+        text: Compared simulated trajectories with high-speed video tracking of a 3D-printed pendulum.
+        keywords: [experimental physics, data analysis]
+        priority: 2
+
+leadership:
+  - id: lead-robotics
+    org: ESU Robotics Club
+    role: Electronics Lead
+    location: Exampleville, ST
+    start: "2024-09"
+    end: present
+    tags: [leadership]
+    bullets:
+      - id: rc-team
+        text: Lead a 6-person electronics sub-team building the power and motor-control boards for the competition robot.
+        keywords: [leadership, electronics, pcb design]
+      - id: rc-workshops
+        text: Run monthly soldering and Git workshops for new members.
+        keywords: [mentoring, soldering, git]
+        priority: 2
+
+skills:
+  - group: Programming
+    items: ["Python (NumPy, SciPy, pandas)", C++, SQL, MATLAB, Bash, Git, Linux, LaTeX]
+  - group: Data & ML
+    items: [scikit-learn, PyTorch, Matplotlib, PostgreSQL]
+  - group: Hardware & Lab
+    items: [Oscilloscopes, LabVIEW, Arduino, PCB design (KiCad), Soldering, SolidWorks, Optics alignment]
+
+awards:
+  - id: aw-hack
+    title: 2nd place, Exampleville Hardware Hackathon
+    date: "2025-11"
+    tags: [hardware]
+  - id: aw-schol
+    title: Engineering Merit Scholarship
+    org: Example State University
+    date: "2023"
+    priority: 2

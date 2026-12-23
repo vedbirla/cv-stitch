@@ -1,0 +1,33 @@
+# cover-letters/cl-acme-data-analyst.yaml - approved letter (fictional)
+id: cl-acme-data-analyst
+title: Acme Widgets, Data Analyst
+org: Acme Widgets
+role: Data Analyst
+tags: [software]
+source: letters/Acme Widgets Data Analyst.tex:L21-25
+job:
+  number: 1
+  company: Acme Widgets
+  role: Data Analyst
+  role_forms: [Data Analyst]
+  location: Exampleville, ST
+  resume: software
+  file: Acme Widgets Data Analyst.tex
+  source: alex-notes.md:L7
+bullets:
+- id: cl-acme-data-analyst.opening
+  block: opening
+  text: I am applying for the Data Analyst role at Acme Widgets. I will graduate with a B.S.\ in Physics in May 2027.
+  source: letters/Acme Widgets Data Analyst.tex:L21
+- id: cl-acme-data-analyst.experience
+  block: experience
+  text: At Example State, I aligned a laser interferometer and wrote Python scripts for data capture, to within 5\% of the specification.
+  source: letters/Acme Widgets Data Analyst.tex:L23
+- id: cl-acme-data-analyst.closing
+  block: closing
+  text: Acme Widgets' Data Analyst position is a great opportunity for me. I look forward to hearing back from you!
+  source: letters/Acme Widgets Data Analyst.tex:L25
+facts:
+- key: start_date
+  value: June 2027.
+  source: alex-notes.md:L9

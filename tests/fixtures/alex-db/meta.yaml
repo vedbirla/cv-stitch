@@ -1,0 +1,17 @@
+# meta.yaml - test fixture database (fictional person "Alex Example"; nothing here is real)
+schema_version: 1
+inputs_dir: sources        # relative to this folder
+section_order: [contact, education, skills, research, projects, cover-letters]
+sections:
+  contact:       {title: Contact}
+  education:     {title: Education, style: entries}
+  skills:        {title: Technical Skills, style: lines}
+  research:      {title: Research Experience, style: entries}
+  projects:      {title: Projects, style: entries}
+  cover-letters: {title: Cover Letters, style: letter}
+tags:
+  job: [quant, software, scicomp, ml, hardware, nuclear, research]
+  special: [bio, hidden, needs-review]
+  topic: [python, lab, optics, testing]
+export:
+  adjuster_sections: {research: research, projects: projects}

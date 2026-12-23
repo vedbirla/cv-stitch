@@ -1,0 +1,14 @@
+# skills/sk-programming.yaml - Programming
+id: sk-programming
+title: Programming
+tags: [python]
+source: alex-resume.tex:L19
+bullets:
+- id: sk-programming.line
+  label: Programming
+  text: Python (NumPy, SciPy), C++, Julia
+  source: alex-resume.tex:L19
+  variants:
+  - id: sk-programming.line~short
+    text: Python, C++
+    source: alex-resume.tex:L20
